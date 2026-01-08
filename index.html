@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Age Calculator — CodeAlpha</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container" role="main">
+    <section class="card" aria-labelledby="heading">
+      <h1 id="heading">Age Calculator</h1>
+      <p class="sub">Enter your Date of Birth to calculate your exact age in years, months, and days.</p>
+
+      <form id="age-form" novalidate>
+        <fieldset class="grid">
+          <legend class="sr-only">Date of Birth</legend>
+
+          <div class="field">
+            <label for="day">Day</label>
+            <input id="day" name="day" type="number" inputmode="numeric" placeholder="DD" min="1" max="31" required />
+          </div>
+
+          <div class="field">
+            <label for="month">Month</label>
+            <input id="month" name="month" type="number" inputmode="numeric" placeholder="MM" min="1" max="12" required />
+          </div>
+
+          <div class="field">
+            <label for="year">Year</label>
+            <input id="year" name="year" type="number" inputmode="numeric" placeholder="YYYY" min="1900" max="2100" required />
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn">Calculate Age</button>
+        <p id="error" class="error" role="alert" aria-live="assertive"></p>
+      </form>
+
+      <div id="result" class="result" aria-live="polite" aria-atomic="true">
+        <div class="result-line"><span class="value" id="years">--</span><span class="label">Years</span></div>
+        <div class="result-line"><span class="value" id="months">--</span><span class="label">Months</span></div>
+        <div class="result-line"><span class="value" id="days">--</span><span class="label">Days</span></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
